@@ -1,0 +1,28 @@
+diff -uNr ubiquity-original/bin/ubiquity ubiquity-fork/bin/ubiquity
+--- ubiquity-original/bin/ubiquity	2026-07-10 12:00:00.000000000 -0300
++++ ubiquity-fork/bin/ubiquity	2026-07-10 19:00:00.000000000 -0300
+@@ -95,6 +95,7 @@
+     'welcome',
+     'language',
+     'prepare',
++    'alinix',
+     'partman',
+     'timezone',
+     'users',
+diff -uNr ubiquity-original/ubiquity/frontend/gtk_ui.py ubiquity-fork/ubiquity/frontend/gtk_ui.py
+--- ubiquity-original/ubiquity/frontend/gtk_ui.py	2026-07-10 12:00:00.000000000 -0300
++++ ubiquity-fork/ubiquity/frontend/gtk_ui.py	2026-07-10 19:00:00.000000000 -0300
+@@ -48,6 +48,7 @@
+     'ubi-welcome',
+     'ubi-language',
+     'ubi-prepare',
++    'ubi-alinix',
+     'ubi-partman',
+     'ubi-timezone',
+     'ubi-users',
+diff -uNr ubiquity-original/ubiquity/plugins/ubi-alinix.py ubiquity-fork/ubiquity/plugins/ubi-alinix.py
+--- ubiquity-original/ubiquity/plugins/ubi-alinix.py	1969-12-31 21:00:00.000000000 -0300
++++ ubiquity-fork/ubiquity/plugins/ubi-alinix.py	2026-07-10 19:00:00.000000000 -0300
+@@ -0,0 +1,280 @@
++# Plugin do Alinix para Ubiquity
++# Copiar conteúdo do plugins/ubi-alinix.py

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Instalador Alinix OS
+Comment=Instalador oficial do Alinix OS (fork do Ubiquity)
+Exec=jinstaller
+Icon=system-run
+Terminal=false
+Categories=System;
+StartupWMClass=jinstaller
+Keywords=Install;OS;Alinix;System;Setup;

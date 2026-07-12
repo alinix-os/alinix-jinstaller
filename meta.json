@@ -1,0 +1,10 @@
+{
+  "name": "alinix-jinstaller",
+  "version": "1.0.2",
+  "description": "Alinix OS Installer - Instalador do sistema",
+  "maintainer": "Alinix OS <dev@alinix.io>",
+  "architecture": "all",
+  "depends": "python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-gtk-3.0, calamares, calamares-settings-debian",
+  "section": "misc",
+  "priority": "optional"
+}
